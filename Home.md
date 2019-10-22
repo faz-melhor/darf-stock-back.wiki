@@ -1,3 +1,4 @@
+```json
 {
   "summary": {
     "positions": [
@@ -18,3 +19,4 @@
     "tax": 0
   }
 }
+```
